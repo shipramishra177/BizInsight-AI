@@ -1,6 +1,9 @@
 # BizInsight AI | Business Analytics & Forecasting
 
 A six-week data analytics project focused on understanding sales performance, customer behaviour, inventory management and business profitability using Python and predictive analytics.
+## Dashboard Preview
+
+![BizInsight AI Dashboard](bizinsight-dashboard.png)
 
 ## Project Overview
 
